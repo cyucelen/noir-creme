@@ -41,6 +41,7 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 | [fzf](ports/fzf/) | `ports/fzf/` |
 | [bat](ports/bat/) | `ports/bat/` |
 | [Lazygit](ports/lazygit/) | `ports/lazygit/` |
+| [btop](ports/btop/) | `ports/btop/` |
 | [zsh-syntax-highlighting](ports/zsh-syntax-highlighting/) | `ports/zsh-syntax-highlighting/` |
 
 ## 🚀 Installation

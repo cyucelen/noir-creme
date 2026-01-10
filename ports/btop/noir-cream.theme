@@ -1,0 +1,89 @@
+# Noir Cream theme for btop
+# Copy to ~/.config/btop/themes/
+
+# Main background
+theme[main_bg]="#0a0a0a"
+
+# Main text color
+theme[main_fg]="#e8e4dc"
+
+# Title color for boxes
+theme[title]="#e8e4dc"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#d4c9a8"
+
+# Background color of selected items
+theme[selected_bg]="#2a2520"
+
+# Foreground color of selected items
+theme[selected_fg]="#e8e4dc"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#6e6e6e"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#c8c4bc"
+
+# Misc colors for processes box including mini cpu graphs
+theme[proc_misc]="#d4c9a8"
+
+# CPU box outline color
+theme[cpu_box]="#3d3d3d"
+
+# Memory/disks box outline color
+theme[mem_box]="#3d3d3d"
+
+# Net up/down box outline color
+theme[net_box]="#3d3d3d"
+
+# Processes box outline color
+theme[proc_box]="#3d3d3d"
+
+# Box divider line and target selector for net box
+theme[div_line]="#3d3d3d"
+
+# Temperature graph color
+theme[temp_start]="#9aab8a"
+theme[temp_mid]="#b8a07a"
+theme[temp_end]="#c47a7a"
+
+# CPU graph colors
+theme[cpu_start]="#9aab8a"
+theme[cpu_mid]="#d4c9a8"
+theme[cpu_end]="#c47a7a"
+
+# Mem/Disk free meter
+theme[free_start]="#8a9aab"
+theme[free_mid]="#8aaba3"
+theme[free_end]="#9aab8a"
+
+# Mem/Disk cached meter
+theme[cached_start]="#8a9aab"
+theme[cached_mid]="#a38a9a"
+theme[cached_end]="#c3aaba"
+
+# Mem/Disk available meter
+theme[available_start]="#b8a07a"
+theme[available_mid]="#d4c9a8"
+theme[available_end]="#e8dfc0"
+
+# Mem/Disk used meter
+theme[used_start]="#9aab8a"
+theme[used_mid]="#b8a07a"
+theme[used_end]="#c47a7a"
+
+# Download graph colors
+theme[download_start]="#8aaba3"
+theme[download_mid]="#8a9aab"
+theme[download_end]="#a38a9a"
+
+# Upload graph colors
+theme[upload_start]="#9aab8a"
+theme[upload_mid]="#b8a07a"
+theme[upload_end]="#d4c9a8"
+
+# Process box color gradient for threads, mem and cpu usage
+theme[process_start]="#8a9aab"
+theme[process_mid]="#d4c9a8"
+theme[process_end]="#c47a7a"
