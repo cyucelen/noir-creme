@@ -3,7 +3,7 @@
 A warm, dark theme with cream accents. Designed for long coding sessions with carefully balanced contrast and muted, earthy tones.
 
 <p align="center">
-  <img src="assets/palette.png" alt="Noir Cream Palette" width="600">
+  <img src="assets/palette.png" alt="Noir Cream Palette" width="800">
 </p>
 
 ## 🎨 Palette
