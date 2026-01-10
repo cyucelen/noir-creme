@@ -39,7 +39,6 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 | [Neovim](ports/neovim/) | `ports/neovim/` |
 | [VS Code / Cursor](ports/vscode/) | `ports/vscode/` |
 | [Ghostty](ports/ghostty/) | `ports/ghostty/` |
-| [WezTerm](ports/wezterm/) | `ports/wezterm/` |
 | [tmux](ports/tmux/) | `ports/tmux/` |
 | [Starship](ports/starship/) | `ports/starship/` |
 | [fzf](ports/fzf/) | `ports/fzf/` |
