@@ -32,6 +32,7 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 
 | Application | Path |
 |-------------|------|
+| [Neovim](ports/neovim/) | `ports/neovim/` |
 | [Cursor/VS Code](ports/cursors/) | `ports/cursors/` |
 | [Ghostty](ports/ghostty/) | `ports/ghostty/` |
 | [WezTerm](ports/wezterm/) | `ports/wezterm/` |
@@ -43,6 +44,17 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 | [zsh-syntax-highlighting](ports/zsh-syntax-highlighting/) | `ports/zsh-syntax-highlighting/` |
 
 ## 🚀 Installation
+
+### Neovim
+
+```bash
+cp ports/neovim/colors/noir-cream.lua ~/.config/nvim/colors/
+```
+
+Then in your `init.lua`:
+```lua
+vim.cmd.colorscheme("noir-cream")
+```
 
 ### Cursor / VS Code
 

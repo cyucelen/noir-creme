@@ -3,7 +3,7 @@
 
 export FZF_DEFAULT_OPTS="
   --color=bg+:#2a2520
-  --color=bg:#0a0a0a
+  --color=bg:-1
   --color=border:#3d3d3d
   --color=fg:#c8c4bc
   --color=fg+:#e8e4dc
