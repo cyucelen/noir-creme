@@ -81,13 +81,6 @@ Then add to your Ghostty config:
 theme = noir-cream
 ```
 
-### fzf
-
-Add to your `.zshrc`:
-```bash
-source ~/projects/noir-cream/ports/fzf/noir-cream.sh
-```
-
 ### tmux
 
 Add to your `.tmux.conf`:
@@ -95,9 +88,52 @@ Add to your `.tmux.conf`:
 source-file ~/projects/noir-cream/ports/tmux/noir-cream.tmux.conf
 ```
 
+### Starship
+
+Add the palette to your `~/.config/starship.toml`:
+```bash
+cat ports/starship/noir-cream.toml >> ~/.config/starship.toml
+```
+
+### fzf
+
+Add to your `.zshrc`:
+```bash
+source ~/projects/noir-cream/ports/fzf/noir-cream.sh
+```
+
+### bat
+
+```bash
+mkdir -p "$(bat --config-dir)/themes"
+cp ports/bat/noir-cream.tmTheme "$(bat --config-dir)/themes/"
+bat cache --build
+```
+
+Then use with `bat --theme="noir-cream"` or set in config.
+
 ### Lazygit
 
-Copy the theme config to `~/.config/lazygit/config.yml`
+Copy the theme to your config:
+```bash
+cat ports/lazygit/noir-cream.yml >> ~/.config/lazygit/config.yml
+```
+
+### btop
+
+```bash
+mkdir -p ~/.config/btop/themes
+cp ports/btop/noir-cream.theme ~/.config/btop/themes/
+```
+
+Then in btop: `Esc` → Options → Theme → select `noir-cream`
+
+### Chrome
+
+1. Open `chrome://extensions/`
+2. Enable **Developer mode** (top right)
+3. Click **Load unpacked**
+4. Select the `ports/chrome/` folder
 
 ### zsh-syntax-highlighting
 
