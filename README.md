@@ -14,23 +14,23 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 
 | Name       | Hex       | Preview |
 |------------|-----------|---------|
-| Crust      | `#050505` | ![](https://via.placeholder.com/20/050505/050505) |
-| Mantle     | `#0a0a0a` | ![](https://via.placeholder.com/20/0a0a0a/0a0a0a) |
-| Base       | `#0f0f0f` | ![](https://via.placeholder.com/20/0f0f0f/0f0f0f) |
-| Surface0   | `#141414` | ![](https://via.placeholder.com/20/141414/141414) |
-| Surface1   | `#1a1a1a` | ![](https://via.placeholder.com/20/1a1a1a/1a1a1a) |
-| Surface2   | `#2a2520` | ![](https://via.placeholder.com/20/2a2520/2a2520) |
-| Overlay0   | `#3d3d3d` | ![](https://via.placeholder.com/20/3d3d3d/3d3d3d) |
-| Overlay1   | `#6e6e6e` | ![](https://via.placeholder.com/20/6e6e6e/6e6e6e) |
-| Text       | `#e8e4dc` | ![](https://via.placeholder.com/20/e8e4dc/e8e4dc) |
-| Subtext1   | `#c8c4bc` | ![](https://via.placeholder.com/20/c8c4bc/c8c4bc) |
-| Cream      | `#d4c9a8` | ![](https://via.placeholder.com/20/d4c9a8/d4c9a8) |
-| Warm Gold  | `#b8a07a` | ![](https://via.placeholder.com/20/b8a07a/b8a07a) |
-| Red        | `#c47a7a` | ![](https://via.placeholder.com/20/c47a7a/c47a7a) |
-| Green      | `#9aab8a` | ![](https://via.placeholder.com/20/9aab8a/9aab8a) |
-| Blue       | `#8a9aab` | ![](https://via.placeholder.com/20/8a9aab/8a9aab) |
-| Magenta    | `#a38a9a` | ![](https://via.placeholder.com/20/a38a9a/a38a9a) |
-| Cyan       | `#8aaba3` | ![](https://via.placeholder.com/20/8aaba3/8aaba3) |
+| Crust      | `#050505` | ![#050505](https://img.shields.io/badge/-%20-050505?style=flat-square) |
+| Mantle     | `#0a0a0a` | ![#0a0a0a](https://img.shields.io/badge/-%20-0a0a0a?style=flat-square) |
+| Base       | `#0f0f0f` | ![#0f0f0f](https://img.shields.io/badge/-%20-0f0f0f?style=flat-square) |
+| Surface0   | `#141414` | ![#141414](https://img.shields.io/badge/-%20-141414?style=flat-square) |
+| Surface1   | `#1a1a1a` | ![#1a1a1a](https://img.shields.io/badge/-%20-1a1a1a?style=flat-square) |
+| Surface2   | `#2a2520` | ![#2a2520](https://img.shields.io/badge/-%20-2a2520?style=flat-square) |
+| Overlay0   | `#3d3d3d` | ![#3d3d3d](https://img.shields.io/badge/-%20-3d3d3d?style=flat-square) |
+| Overlay1   | `#6e6e6e` | ![#6e6e6e](https://img.shields.io/badge/-%20-6e6e6e?style=flat-square) |
+| Text       | `#e8e4dc` | ![#e8e4dc](https://img.shields.io/badge/-%20-e8e4dc?style=flat-square) |
+| Subtext1   | `#c8c4bc` | ![#c8c4bc](https://img.shields.io/badge/-%20-c8c4bc?style=flat-square) |
+| Cream      | `#d4c9a8` | ![#d4c9a8](https://img.shields.io/badge/-%20-d4c9a8?style=flat-square) |
+| Warm Gold  | `#b8a07a` | ![#b8a07a](https://img.shields.io/badge/-%20-b8a07a?style=flat-square) |
+| Red        | `#c47a7a` | ![#c47a7a](https://img.shields.io/badge/-%20-c47a7a?style=flat-square) |
+| Green      | `#9aab8a` | ![#9aab8a](https://img.shields.io/badge/-%20-9aab8a?style=flat-square) |
+| Blue       | `#8a9aab` | ![#8a9aab](https://img.shields.io/badge/-%20-8a9aab?style=flat-square) |
+| Magenta    | `#a38a9a` | ![#a38a9a](https://img.shields.io/badge/-%20-a38a9a?style=flat-square) |
+| Cyan       | `#8aaba3` | ![#8aaba3](https://img.shields.io/badge/-%20-8aaba3?style=flat-square) |
 
 ## 📦 Ports
 
