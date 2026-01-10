@@ -8,10 +8,6 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 
 ## 🎨 Palette
 
-<p align="center">
-  <img src="assets/palette.png" alt="Noir Cream Palette" width="800">
-</p>
-
 | Name       | Hex       | Preview |
 |------------|-----------|---------|
 | Crust      | `#050505` | ![#050505](https://img.shields.io/badge/-%20-050505?style=flat-square) |
