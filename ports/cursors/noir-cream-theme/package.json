@@ -1,0 +1,20 @@
+{
+  "name": "noir-cream-theme",
+  "displayName": "Noir Cream",
+  "description": "A warm, dark theme with cream accents",
+  "version": "1.0.0",
+  "publisher": "cagatay",
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Noir Cream",
+        "uiTheme": "vs-dark",
+        "path": "./themes/noir-cream-color-theme.json"
+      }
+    ]
+  }
+}

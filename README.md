@@ -1,0 +1,100 @@
+# 🌙 Noir Cream
+
+A warm, dark theme with cream accents. Designed for long coding sessions with carefully balanced contrast and muted, earthy tones.
+
+<p align="center">
+  <img src="assets/palette.png" alt="Noir Cream Palette" width="600">
+</p>
+
+## 🎨 Palette
+
+| Name       | Hex       | Preview |
+|------------|-----------|---------|
+| Crust      | `#050505` | ![](https://via.placeholder.com/20/050505/050505) |
+| Mantle     | `#0a0a0a` | ![](https://via.placeholder.com/20/0a0a0a/0a0a0a) |
+| Base       | `#0f0f0f` | ![](https://via.placeholder.com/20/0f0f0f/0f0f0f) |
+| Surface0   | `#141414` | ![](https://via.placeholder.com/20/141414/141414) |
+| Surface1   | `#1a1a1a` | ![](https://via.placeholder.com/20/1a1a1a/1a1a1a) |
+| Surface2   | `#2a2520` | ![](https://via.placeholder.com/20/2a2520/2a2520) |
+| Overlay0   | `#3d3d3d` | ![](https://via.placeholder.com/20/3d3d3d/3d3d3d) |
+| Overlay1   | `#6e6e6e` | ![](https://via.placeholder.com/20/6e6e6e/6e6e6e) |
+| Text       | `#e8e4dc` | ![](https://via.placeholder.com/20/e8e4dc/e8e4dc) |
+| Subtext1   | `#c8c4bc` | ![](https://via.placeholder.com/20/c8c4bc/c8c4bc) |
+| Cream      | `#d4c9a8` | ![](https://via.placeholder.com/20/d4c9a8/d4c9a8) |
+| Warm Gold  | `#b8a07a` | ![](https://via.placeholder.com/20/b8a07a/b8a07a) |
+| Red        | `#c47a7a` | ![](https://via.placeholder.com/20/c47a7a/c47a7a) |
+| Green      | `#9aab8a` | ![](https://via.placeholder.com/20/9aab8a/9aab8a) |
+| Blue       | `#8a9aab` | ![](https://via.placeholder.com/20/8a9aab/8a9aab) |
+| Magenta    | `#a38a9a` | ![](https://via.placeholder.com/20/a38a9a/a38a9a) |
+| Cyan       | `#8aaba3` | ![](https://via.placeholder.com/20/8aaba3/8aaba3) |
+
+## 📦 Ports
+
+| Application | Path |
+|-------------|------|
+| [Cursor/VS Code](ports/cursors/) | `ports/cursors/` |
+| [Ghostty](ports/ghostty/) | `ports/ghostty/` |
+| [WezTerm](ports/wezterm/) | `ports/wezterm/` |
+| [tmux](ports/tmux/) | `ports/tmux/` |
+| [Starship](ports/starship/) | `ports/starship/` |
+| [fzf](ports/fzf/) | `ports/fzf/` |
+| [bat](ports/bat/) | `ports/bat/` |
+| [Lazygit](ports/lazygit/) | `ports/lazygit/` |
+| [zsh-syntax-highlighting](ports/zsh-syntax-highlighting/) | `ports/zsh-syntax-highlighting/` |
+
+## 🚀 Installation
+
+### Cursor / VS Code
+
+```bash
+cd ports/cursors/noir-cream-theme
+npx @vscode/vsce package --allow-missing-repository
+# Then: Cmd+Shift+P → "Extensions: Install from VSIX..."
+```
+
+### Ghostty
+
+```bash
+mkdir -p ~/.config/ghostty/themes
+cp ports/ghostty/noir-cream ~/.config/ghostty/themes/
+```
+
+Then add to your Ghostty config:
+```
+theme = noir-cream
+```
+
+### fzf
+
+Add to your `.zshrc`:
+```bash
+source ~/projects/noir-cream/ports/fzf/noir-cream.sh
+```
+
+### tmux
+
+Add to your `.tmux.conf`:
+```bash
+source-file ~/projects/noir-cream/ports/tmux/noir-cream.tmux.conf
+```
+
+### Lazygit
+
+Copy the theme config to `~/.config/lazygit/config.yml`
+
+### zsh-syntax-highlighting
+
+Add to your `.zshrc` after loading zsh-syntax-highlighting:
+```bash
+source ~/projects/noir-cream/ports/zsh-syntax-highlighting/noir-cream.zsh
+```
+
+## 🛠️ Palette Files
+
+- `palette/palette.json` - Full palette definition
+- `palette/palette.css` - CSS custom properties
+- `palette/palette.sh` - Shell environment variables
+
+## 📄 License
+
+MIT

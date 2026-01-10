@@ -1,0 +1,27 @@
+# Noir Cream palette for Starship
+# Add to your starship.toml
+
+palette = "noir-cream"
+
+[palettes.noir-cream]
+crust = "#050505"
+mantle = "#0a0a0a"
+base = "#0f0f0f"
+surface0 = "#141414"
+surface1 = "#1a1a1a"
+surface2 = "#2a2520"
+overlay0 = "#3d3d3d"
+overlay1 = "#6e6e6e"
+text = "#e8e4dc"
+subtext1 = "#c8c4bc"
+subtext0 = "#a8a4a0"
+cream = "#d4c9a8"
+warm_gold = "#b8a07a"
+soft_gold = "#e8dfc0"
+red = "#c47a7a"
+green = "#9aab8a"
+yellow = "#d4c9a8"
+blue = "#8a9aab"
+magenta = "#a38a9a"
+cyan = "#8aaba3"
+orange = "#b8a07a"

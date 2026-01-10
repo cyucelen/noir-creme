@@ -1,0 +1,60 @@
+{
+  "name": "Noir Cream",
+  "description": "A warm, dark theme with cream accents",
+  "palette": {
+    "base": {
+      "crust": "#050505",
+      "mantle": "#0a0a0a",
+      "base": "#0f0f0f",
+      "surface0": "#141414",
+      "surface1": "#1a1a1a",
+      "surface2": "#2a2520",
+      "overlay0": "#3d3d3d",
+      "overlay1": "#6e6e6e"
+    },
+    "text": {
+      "text": "#e8e4dc",
+      "subtext1": "#c8c4bc",
+      "subtext0": "#a8a4a0"
+    },
+    "accent": {
+      "cream": "#d4c9a8",
+      "warmGold": "#b8a07a",
+      "softGold": "#e8dfc0"
+    },
+    "semantic": {
+      "red": "#c47a7a",
+      "redBright": "#d49a9a",
+      "green": "#9aab8a",
+      "greenBright": "#b3c4a3",
+      "yellow": "#d4c9a8",
+      "yellowBright": "#e8dfc0",
+      "blue": "#8a9aab",
+      "blueBright": "#a3b4c4",
+      "magenta": "#a38a9a",
+      "magentaBright": "#c3aaba",
+      "cyan": "#8aaba3",
+      "cyanBright": "#a3c4bc",
+      "orange": "#b8a07a",
+      "orangeBright": "#d4bc94"
+    }
+  },
+  "ansi": {
+    "black": "#1a1a1a",
+    "red": "#c47a7a",
+    "green": "#9aab8a",
+    "yellow": "#d4c9a8",
+    "blue": "#8a9aab",
+    "magenta": "#a38a9a",
+    "cyan": "#8aaba3",
+    "white": "#c8c4bc",
+    "brightBlack": "#3d3d3d",
+    "brightRed": "#d49a9a",
+    "brightGreen": "#b3c4a3",
+    "brightYellow": "#e8dfc0",
+    "brightBlue": "#a3b4c4",
+    "brightMagenta": "#c3aaba",
+    "brightCyan": "#a3c4bc",
+    "brightWhite": "#e8e4dc"
+  }
+}

@@ -1,0 +1,38 @@
+/* Noir Cream Color Palette */
+:root {
+  /* Base */
+  --nc-crust: #050505;
+  --nc-mantle: #0a0a0a;
+  --nc-base: #0f0f0f;
+  --nc-surface0: #141414;
+  --nc-surface1: #1a1a1a;
+  --nc-surface2: #2a2520;
+  --nc-overlay0: #3d3d3d;
+  --nc-overlay1: #6e6e6e;
+
+  /* Text */
+  --nc-text: #e8e4dc;
+  --nc-subtext1: #c8c4bc;
+  --nc-subtext0: #a8a4a0;
+
+  /* Accent */
+  --nc-cream: #d4c9a8;
+  --nc-warm-gold: #b8a07a;
+  --nc-soft-gold: #e8dfc0;
+
+  /* Semantic Colors */
+  --nc-red: #c47a7a;
+  --nc-red-bright: #d49a9a;
+  --nc-green: #9aab8a;
+  --nc-green-bright: #b3c4a3;
+  --nc-yellow: #d4c9a8;
+  --nc-yellow-bright: #e8dfc0;
+  --nc-blue: #8a9aab;
+  --nc-blue-bright: #a3b4c4;
+  --nc-magenta: #a38a9a;
+  --nc-magenta-bright: #c3aaba;
+  --nc-cyan: #8aaba3;
+  --nc-cyan-bright: #a3c4bc;
+  --nc-orange: #b8a07a;
+  --nc-orange-bright: #d4bc94;
+}

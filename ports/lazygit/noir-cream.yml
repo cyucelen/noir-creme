@@ -1,0 +1,26 @@
+# Noir Cream theme for Lazygit
+# Copy to ~/.config/lazygit/config.yml under 'gui' key
+
+gui:
+  theme:
+    activeBorderColor:
+      - "#d4c9a8"
+      - bold
+    inactiveBorderColor:
+      - "#3d3d3d"
+    optionsTextColor:
+      - "#8a9aab"
+    selectedLineBgColor:
+      - "#2a2520"
+    selectedRangeBgColor:
+      - "#2a2520"
+    cherryPickedCommitBgColor:
+      - "#b8a07a"
+    cherryPickedCommitFgColor:
+      - "#0a0a0a"
+    unstagedChangesColor:
+      - "#c47a7a"
+    defaultFgColor:
+      - "#e8e4dc"
+    searchingActiveBorderColor:
+      - "#d4c9a8"
