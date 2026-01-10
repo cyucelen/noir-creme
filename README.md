@@ -3,10 +3,14 @@
 A warm, dark theme with cream accents. Designed for long coding sessions with carefully balanced contrast and muted, earthy tones.
 
 <p align="center">
-  <img src="assets/palette.png" alt="Noir Cream Palette" width="800">
+  <img src="assets/screenshot.png" alt="Noir Cream Screenshot" width="800">
 </p>
 
 ## 🎨 Palette
+
+<p align="center">
+  <img src="assets/palette.png" alt="Noir Cream Palette" width="800">
+</p>
 
 | Name       | Hex       | Preview |
 |------------|-----------|---------|
@@ -33,7 +37,7 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 | Application | Path |
 |-------------|------|
 | [Neovim](ports/neovim/) | `ports/neovim/` |
-| [Cursor/VS Code](ports/cursors/) | `ports/cursors/` |
+| [VS Code / Cursor](ports/vscode/) | `ports/vscode/` |
 | [Ghostty](ports/ghostty/) | `ports/ghostty/` |
 | [WezTerm](ports/wezterm/) | `ports/wezterm/` |
 | [tmux](ports/tmux/) | `ports/tmux/` |
@@ -58,10 +62,10 @@ Then in your `init.lua`:
 vim.cmd.colorscheme("noir-cream")
 ```
 
-### Cursor / VS Code
+### VS Code / Cursor
 
 ```bash
-cd ports/cursors/noir-cream-theme
+cd ports/vscode/noir-cream-theme
 npx @vscode/vsce package --allow-missing-repository
 # Then: Cmd+Shift+P → "Extensions: Install from VSIX..."
 ```
