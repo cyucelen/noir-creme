@@ -1,8 +1,8 @@
 # Noir Cream theme for btop
 # Copy to ~/.config/btop/themes/
 
-# Main background
-theme[main_bg]="#0a0a0a"
+# Main background (empty for transparent)
+theme[main_bg]=""
 
 # Main text color
 theme[main_fg]="#e8e4dc"
