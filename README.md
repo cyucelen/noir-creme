@@ -34,6 +34,7 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 |-------------|------|
 | [Neovim](ports/neovim/) | `ports/neovim/` |
 | [VS Code / Cursor](ports/vscode/) | `ports/vscode/` |
+| [Zed](ports/zed/) | `ports/zed/` |
 | [Ghostty](ports/ghostty/) | `ports/ghostty/` |
 | [tmux](ports/tmux/) | `ports/tmux/` |
 | [Starship](ports/starship/) | `ports/starship/` |
@@ -63,6 +64,22 @@ vim.cmd.colorscheme("noir-cream")
 cd ports/vscode/noir-cream-theme
 npx @vscode/vsce package --allow-missing-repository
 # Then: Cmd+Shift+P → "Extensions: Install from VSIX..."
+```
+
+### Zed
+
+```bash
+mkdir -p ~/.config/zed/themes
+cp ports/zed/noir-cream.json ~/.config/zed/themes/
+```
+
+Then open Zed's Command Palette (`Cmd+Shift+P`) → "theme selector: toggle" → select "Noir Cream"
+
+Or add to your `~/.config/zed/settings.json`:
+```json
+{
+  "theme": "Noir Cream"
+}
 ```
 
 ### Ghostty
