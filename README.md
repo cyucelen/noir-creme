@@ -44,6 +44,7 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 | [btop](ports/btop/) | `ports/btop/` |
 | [Chrome](ports/chrome/) | `ports/chrome/` |
 | [zsh-syntax-highlighting](ports/zsh-syntax-highlighting/) | `ports/zsh-syntax-highlighting/` |
+| [OpenCode](ports/opencode/) | `ports/opencode/` |
 
 ## 🚀 Installation
 
@@ -154,6 +155,15 @@ Add to your `.zshrc` after loading zsh-syntax-highlighting:
 ```bash
 source ~/projects/noir-cream/ports/zsh-syntax-highlighting/noir-cream.zsh
 ```
+
+### OpenCode
+
+```bash
+mkdir -p ~/.config/opencode/themes
+cp ports/opencode/noir-cream.json ~/.config/opencode/themes/
+```
+
+Then use `/theme` in OpenCode and select "Noir Cream".
 
 ## 🛠️ Palette Files
 
