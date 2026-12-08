@@ -65,7 +65,7 @@
     "--chat-selection-foreground": "#e8e4dc",
     "--text-link": "#8a9aab",
     "--theme-accent-foreground": "#0a0a0a",
-    "--editor-selection": "#2a2520",
+    "--editor-selection": "#b8a07a40",
     "--diff-added": "#9aab8a",
     "--diff-added-background": "#21241e",
     "--diff-added-emphasis": "#32372e",

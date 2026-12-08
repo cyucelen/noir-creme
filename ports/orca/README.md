@@ -46,7 +46,7 @@ Every text/background pair in the app theme meets 4.5:1 contrast, so Orca keeps 
 | Cards | `#0f0f0f` |
 | Menus, popovers | `#141414` |
 | Borders | `#1a1a1a` |
-| Selection, hover | `#2a2520` |
+| Selection, hover | `#2a2520` (editor selection: `#b8a07a` at 25%) |
 | Foreground | `#e8e4dc` |
 | Muted text | `#a8a4a0` |
 | Primary, tab indicator | `#d4c9a8` |
