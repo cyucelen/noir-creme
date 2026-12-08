@@ -1,0 +1,30 @@
+{
+  "manifestVersion": 2,
+  "id": "noir-cream",
+  "name": "Noir Cream",
+  "version": "1.0.0",
+  "execution": "data",
+  "description": "A warm, dark theme with cream accents: app theme and terminal theme.",
+  "license": "MIT",
+  "repository": "https://github.com/cyucelen/noir-creme",
+  "engines": {
+    "orca": ">=1.4.246"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "id": "noir-cream",
+        "title": "Noir Cream",
+        "path": "themes/noir-cream.json"
+      }
+    ],
+    "terminalThemes": [
+      {
+        "id": "noir-cream-terminal",
+        "title": "Noir Cream",
+        "path": "terminal/noir-cream.json"
+      }
+    ]
+  },
+  "capabilities": []
+}
