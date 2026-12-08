@@ -35,6 +35,7 @@ A warm, dark theme with cream accents. Designed for long coding sessions with ca
 | [Neovim](ports/neovim/) | `ports/neovim/` |
 | [VS Code / Cursor](ports/vscode/) | `ports/vscode/` |
 | [Zed](ports/zed/) | `ports/zed/` |
+| [Orca](ports/orca/) | `ports/orca/` |
 | [Ghostty](ports/ghostty/) | `ports/ghostty/` |
 | [tmux](ports/tmux/) | `ports/tmux/` |
 | [Starship](ports/starship/) | `ports/starship/` |
@@ -81,6 +82,22 @@ Or add to your `~/.config/zed/settings.json`:
   "theme": "Noir Cream"
 }
 ```
+
+### Orca
+
+Requires Orca 1.4.246 or later.
+
+1. Open Settings → Plugins and click **Turn on plugins**.
+2. Click **Development folders…** and add the `ports/orca` folder.
+
+Or from a terminal:
+```bash
+orca plugin dev load ports/orca
+```
+
+Then pick the themes:
+- Settings → Appearance → **Dark theme** → "Noir Cream"
+- Settings → Terminal → **Terminal themes** → **Dark theme** → "Noir Cream"
 
 ### Ghostty
 
